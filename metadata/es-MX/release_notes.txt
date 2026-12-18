@@ -1,0 +1,9 @@
+Primera versión de SexyIRC en la Mac App Store.
+
+• Varias redes IRC a la vez, con TLS, SASL y proxy SOCKS5 por red.
+• Paleta ⌘K para saltar a cualquier canal, privado o red.
+• Historial del servidor (IRCv3 chathistory) en un bloque "mientras no estabas".
+• Lista de canales con /list, búsqueda con ⌘F y más de 40 comandos IRC.
+• Notificaciones de menciones y privados, palabras resaltadas y aviso de amigos.
+• DCC para archivos y chat directo, siempre con tu permiso.
+• Cuatro acentos de color y log local opcional.

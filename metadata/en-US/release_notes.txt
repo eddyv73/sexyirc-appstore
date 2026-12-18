@@ -1,0 +1,9 @@
+SexyIRC's first release on the Mac App Store.
+
+• Several IRC networks at once, with TLS, SASL and a SOCKS5 proxy per network.
+• A ⌘K palette to jump to any channel, private chat or network.
+• Server history (IRCv3 chathistory) in a "while you were away" block.
+• Channel list with /list, ⌘F search and over 40 IRC commands.
+• Notifications for mentions and private messages, highlight words and friend alerts.
+• DCC for files and direct chat, always with your permission.
+• Four accent colors and an optional local log.

@@ -1,0 +1,47 @@
+SexyIRC is an IRC client for the Mac with the look of a modern terminal: a dark background, a monospaced typeface, a single accent color and everything one shortcut away. It connects to the IRC servers you choose, several networks at once, and needs no account or service of its own.
+
+BUILT FOR THE KEYBOARD
+• ⌘K / Ctrl+K opens a palette to jump to any channel, private chat or network, run commands and change settings.
+• ⌘1…⌘9 go to each buffer, ⌘↑ / ⌘↓ to the previous and next, ⌘J jumps to whatever has new messages.
+• Tab completes nicks, #channels and /commands; ↑ / ↓ recall what you sent.
+• ⌘F searches the conversation and highlights every match.
+• Over 40 classic IRC commands: /join, /msg, /query, /whois, /topic, /mode, /kick, /ban, /away, /list and more; /help explains them.
+
+MANY NETWORKS, ONE WINDOW
+• A tree of networks and numbered channels, a nick list with operators and voice, and a status bar with the active network's buffers.
+• Adding or editing a network never drops the others; if a connection fails, SexyIRC retries on its own and rejoins your channels.
+• Well-known networks come preconfigured: pick one and the server, port and TLS are filled in.
+• /list opens a panel with every channel on the network, with a filter and sorting by users or name.
+
+SECURE, YOUR WAY
+• TLS on by default when you add a network.
+• SASL PLAIN to sign in to your account when connecting.
+• SOCKS5 proxy per network, with optional username and password.
+• A global or per-network identity: nick, alternate nick, username and real name.
+• Commands to run on connect, such as identifying with NickServ.
+
+IRCv3 AND SERVER HISTORY
+• server-time, echo-message, away-notify, MONITOR and chathistory batches.
+• History replayed by the server shows up in a "while you were away" block with the original times, and folds away with one click.
+• Works with bouncers and modern servers like any other IRC server.
+
+COMFORTABLE EVERY DAY
+• System notifications and a sound when you are mentioned or get a private message while the window is in the background.
+• Highlight words (/highlight) and a heads-up when a friend comes online (/notify).
+• Ignore nicks or masks with /ignore or by right-clicking a nick.
+• Hide joins and parts from people who are not talking.
+• mIRC colors made readable on the dark background, or stripped with one click.
+• Clickable links; clicking a #channel joins it.
+• Select and copy text; pasting several lines sends them at a calm pace and asks first when there are many.
+• Four accents: green, amber, blue and pink.
+• Optional local log, one file per channel and day, kept only on your Mac.
+
+DCC
+• Files and direct chat with other users. Nothing is accepted on its own: every offer must be accepted or rejected by you.
+
+PRIVACY
+SexyIRC collects no data, has no analytics or ads and uses no accounts. It connects only to the IRC servers you configure. Your settings, passwords and logs stay on your Mac.
+
+The interface is in Spanish.
+
+One-time purchase: no subscription and no in-app purchases.

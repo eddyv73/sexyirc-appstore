@@ -1,0 +1,1 @@
+Modern IRC for your Mac: several networks at once, TLS and SASL, server history and Ctrl+K to jump to any channel. One-time purchase, no subscription.

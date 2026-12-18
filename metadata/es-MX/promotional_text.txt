@@ -1,0 +1,1 @@
+IRC moderno para tu Mac: varias redes a la vez, TLS y SASL, historial del servidor y Ctrl+K para saltar a cualquier canal. Pago único, sin suscripción.
