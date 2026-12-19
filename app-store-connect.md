@@ -46,7 +46,7 @@ cambiar en cualquier versión nueva.
 
 | Campo | Valor |
 |---|---|
-| ☐ Precio base | **USD 4.99** con Estados Unidos como país base |
+| ☐ Precio base | **USD 5.00** con Estados Unidos como país base (decidido: "5 USD de por vida") |
 | ☐ Disponibilidad | Todos los países y regiones (175); revisar la lista de abajo |
 | ☐ Compras dentro de la app | Ninguna |
 | ☐ Suscripciones | Ninguna |
@@ -54,12 +54,12 @@ cambiar en cualquier versión nueva.
 | ☐ Distribución en Mac con Apple silicon (iPhone/iPad) | No aplica: es una app nativa de macOS |
 
 **4.99 o 5.00.** Desde 2023 Apple tiene ~900 puntos de precio y en USD permite terminaciones .99, .00, .90 y .95, así
-que **USD 5.00 existe**. Recomiendo **4.99**: es lo que el comprador espera en la Mac App Store, se lee como "menos de
+que **USD 5.00 existe**. Elegido: **5.00** (decisión del dueño). La alternativa era 4.99: es lo que el comprador espera en la Mac App Store, se lee como "menos de
 5", y Apple ajusta los demás países a precios locales "redondos" desde el país base. Si prefieres el mensaje
 "5 dólares, de por vida", 5.00 también es válido y la diferencia de ingresos es de un centavo por venta.
 
 **Ingreso por venta.** Inscríbete en el **App Store Small Business Program** (comisión del 15 % en lugar del 30 %
-mientras ganes menos de USD 1 millón al año): a 4.99 recibes ≈ **USD 4.24** por venta en EE. UU. (antes de impuestos
+mientras ganes menos de USD 1 millón al año): a 5.00 recibes ≈ **USD 4.25** por venta en EE. UU. (antes de impuestos
 locales, que Apple descuenta en algunos países). La inscripción se pide aparte, en developer.apple.com → App Store
 Small Business Program, y se aplica desde el periodo siguiente.
 
