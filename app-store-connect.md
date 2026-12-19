@@ -186,7 +186,7 @@ The interface is in Spanish. A few words you will see: "conectar" = connect, "ag
 "canal" = channel, "aceptar/rechazar" = accept/reject.
 
 How to test (about 2 minutes):
-1. Open SexyIRC. The sidebar lists preconfigured public networks. Click "Libera.Chat" (irc.libera.chat, port 6697,
+1. Open SexyIRC and press "acepto" (accept) on the first-launch notice. The sidebar lists preconfigured public networks. Click "Libera.Chat" (irc.libera.chat, port 6697,
    TLS) and choose "conectar" (or press ⌘K, type "libera" and press Enter).
 2. The first time you connect, the app asks for a nick: type any nickname, e.g. "review123", and confirm.
 3. When the network shows "directo" (connected), type in the message box at the bottom:
@@ -197,10 +197,14 @@ How to test (about 2 minutes):
    chat, "ignorar" = ignore).
 If Libera.Chat is unreachable from your network, use "OFTC" (irc.oftc.net, 6697, TLS) and "/join #oftc" instead.
 
-User-generated content: the app does not host any content. To block an abusive user, right-click their nick and choose
-"ignorar", or type "/ignore nick" (it also accepts masks like *!*@host); "/unignore" undoes it. Ignored users'
-messages, private messages and DCC offers are hidden. Each IRC network has its own staff and rules for reporting abuse
-(e.g. Libera.Chat: https://libera.chat/policies). Users can contact us at contact@wister.mx or at the support URL.
+User-generated content: the app does not host any content. On first launch the user must accept a notice ("antes de
+empezar") stating that IRC networks are independent and not moderated by the app, that abusive content is not
+tolerated, and how to block and report. To block an abusive user, right-click their nick and choose "ignorar", or type
+"/ignore nick" (it also accepts masks like *!*@host); "/unignore" undoes it. Ignored users' messages, private messages
+and DCC offers are hidden. To report abuse, right-click the nick and choose "reportar abuso…", type
+"/report nick reason", or use Ayuda > "reportar abuso…": it opens a pre-filled email (network, channel, nick and that
+user's recent lines) to contact@wister.mx, and reports are reviewed within 24 hours. Each IRC network also has its own
+staff (e.g. Libera.Chat: https://libera.chat/policies). Support: contact@wister.mx (Ayuda > "soporte / contacto").
 
 DCC file transfers are never accepted automatically: every offer must be accepted with "[aceptar]".
 Encryption: only standard TLS through the system (exempt; ITSAppUsesNonExemptEncryption = NO).
