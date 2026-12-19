@@ -35,7 +35,7 @@ SexyIRC es un cliente IRC para Mac. Esta política explica qué pasa con tus dat
 
 **Cambios.** Si esta política cambia, la nueva versión se publicará en esta misma página con su fecha.
 
-**Contacto.** Dudas sobre privacidad: abre un issue en https://github.com/eddyv73/sexyirc/issues.
+**Contacto.** Dudas sobre privacidad o para reportar abuso: escribe a contact@wister.mx o abre un issue en https://github.com/eddyv73/sexyirc/issues.
 
 ## English
 
@@ -68,4 +68,4 @@ SexyIRC is an IRC client for the Mac. This policy explains what happens to your 
 
 **Changes.** If this policy changes, the new version will be published on this same page with its date.
 
-**Contact.** Privacy questions: open an issue at https://github.com/eddyv73/sexyirc/issues.
+**Contact.** Privacy questions or abuse reports: email contact@wister.mx or open an issue at https://github.com/eddyv73/sexyirc/issues.

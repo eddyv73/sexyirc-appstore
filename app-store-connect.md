@@ -200,7 +200,7 @@ If Libera.Chat is unreachable from your network, use "OFTC" (irc.oftc.net, 6697,
 User-generated content: the app does not host any content. To block an abusive user, right-click their nick and choose
 "ignorar", or type "/ignore nick" (it also accepts masks like *!*@host); "/unignore" undoes it. Ignored users'
 messages, private messages and DCC offers are hidden. Each IRC network has its own staff and rules for reporting abuse
-(e.g. Libera.Chat: https://libera.chat/policies). Users can contact us at the support URL.
+(e.g. Libera.Chat: https://libera.chat/policies). Users can contact us at contact@wister.mx or at the support URL.
 
 DCC file transfers are never accepted automatically: every offer must be accepted with "[aceptar]".
 Encryption: only standard TLS through the system (exempt; ITSAppUsesNonExemptEncryption = NO).
@@ -226,7 +226,7 @@ siempre que el cliente dé herramientas al usuario.
 - **Nada llega solo**: las ofertas DCC requieren `[aceptar]`; DCC se desactiva con proxy.
 - **Ocultar ruido**: ocultar entradas/salidas, quitar colores mIRC.
 - **Salir de un canal o cerrar un privado**: `/part`, `/close`.
-- **Contacto**: URL de soporte (GitHub Issues).
+- **Contacto**: contact@wister.mx (en la app: Ayuda → soporte / contacto) y la URL de soporte (GitHub Issues).
 
 **Huecos a cerrar antes de enviar (recomendado):**
 
